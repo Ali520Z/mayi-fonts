@@ -772,5 +772,194 @@
   "license": "LGPL",
   "poster": "UKIJ Zilwa-poster.jpg",
   "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "ALKATIP-Regular.ttf",
+  "name": "ALKATIP",
+  "family": "ALKATIP",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Asliye-Regular.ttf",
+  "name": "ALKATIP Asliye",
+  "family": "ALKATIP Asliye",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Asliye-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Basma-Regular.ttf",
+  "name": "ALKATIP Basma",
+  "family": "ALKATIP Basma",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Basma-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Basma-Bold.ttf",
+  "name": "ALKATIP Basma Bold",
+  "family": "ALKATIP Basma",
+  "style": "Bold",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Basma Bold-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Basma-Tom-Regular.ttf",
+  "name": "ALKATIP Basma Tom",
+  "family": "ALKATIP Basma Tom",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Basma Tom-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Basma-Tom-Bold.ttf",
+  "name": "ALKATIP Basma Tom Bold",
+  "family": "ALKATIP Basma Tom",
+  "style": "Bold",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Basma Tom Bold-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Gezit-Regular.ttf",
+  "name": "ALKATIP Gezit",
+  "family": "ALKATIP Gezit",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Gezit-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Gezit-Tom-Regular.ttf",
+  "name": "ALKATIP Gezit Tom",
+  "family": "ALKATIP Gezit Tom",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Gezit Tom-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Jornal-Regular.ttf",
+  "name": "ALKATIP Jornal",
+  "family": "ALKATIP Jornal",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Jornal-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Jornal-Tom-Regular.ttf",
+  "name": "ALKATIP Jornal Tom",
+  "family": "ALKATIP Jornal Tom",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Jornal Tom-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Kitab-Regular.ttf",
+  "name": "ALKATIP Kitab",
+  "family": "ALKATIP Kitab",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Kitab-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Kitab-Tom-Regular.ttf",
+  "name": "ALKATIP Kitab Tom",
+  "family": "ALKATIP Kitab Tom",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Kitab Tom-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Kufi-Regular.ttf",
+  "name": "ALKATIP Kufi",
+  "family": "ALKATIP Kufi",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Kufi-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Rukki-Regular.ttf",
+  "name": "ALKATIP Rukki",
+  "family": "ALKATIP Rukki",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Rukki-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Talik-Regular.ttf",
+  "name": "ALKATIP Talik",
+  "family": "ALKATIP Talik",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Talik-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Tor-Regular.ttf",
+  "name": "ALKATIP Tor",
+  "family": "ALKATIP Tor",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Tor-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Tor-Tom-Regular.ttf",
+  "name": "ALKATIP Tor Tom",
+  "family": "ALKATIP Tor Tom",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Tor Tom-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-UI-Regular.ttf",
+  "name": "ALKATIP UI",
+  "family": "ALKATIP UI",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP UI-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Yazma-Regular.ttf",
+  "name": "ALKATIP Yazma",
+  "family": "ALKATIP Yazma",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Yazma-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "ALKATIP-Yazma-Tom-Regular.ttf",
+  "name": "ALKATIP Yazma Tom",
+  "family": "ALKATIP Yazma Tom",
+  "style": "Regular",
+  "license": "ALKATIP",
+  "poster": "ALKATIP Yazma Tom-poster.jpg",
+  "source": "ALKATIP"
+ },
+ {
+  "file": "Noto-Kufi-Arabic-Bold.ttf",
+  "name": "Noto Kufi Arabic Bold",
+  "family": "Noto Kufi Arabic",
+  "style": "Bold",
+  "license": "OFL-1.1",
+  "poster": "Noto Kufi Arabic Bold-poster.jpg",
+  "source": "Google Fonts"
  }
 ]
