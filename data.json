@@ -1,0 +1,776 @@
+[
+ {
+  "file": "UKIJ-3D-Regular.ttf",
+  "name": "UKIJ 3D",
+  "family": "UKIJ 3D",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ 3D-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Basma-Regular.ttf",
+  "name": "UKIJ Basma",
+  "family": "UKIJ Basma",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Basma-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Bom-Regular.ttf",
+  "name": "UKIJ Bom",
+  "family": "UKIJ Bom",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Bom-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-CJK-Regular.ttf",
+  "name": "UKIJ CJK",
+  "family": "UKIJ CJK",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ CJK-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Chechek-Regular.ttf",
+  "name": "UKIJ Chechek",
+  "family": "UKIJ Chechek",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Chechek-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Chiwer-Kesme-Regular.ttf",
+  "name": "UKIJ Chiwer Kesme",
+  "family": "UKIJ Chiwer Kesme",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Chiwer Kesme-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Diwani-Regular.ttf",
+  "name": "UKIJ Diwani",
+  "family": "UKIJ Diwani",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Diwani-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Diwani-Kawak-Regular.ttf",
+  "name": "UKIJ Diwani Kawak",
+  "family": "UKIJ Diwani Kawak",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Diwani Kawak-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Diwani-Tom-Regular.ttf",
+  "name": "UKIJ Diwani Tom",
+  "family": "UKIJ Diwani Tom",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Diwani Tom-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Diwani-Yantu-Regular.ttf",
+  "name": "UKIJ Diwani Yantu",
+  "family": "UKIJ Diwani Yantu",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Diwani Yantu-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Ekran-Regular.ttf",
+  "name": "UKIJ Ekran",
+  "family": "UKIJ Ekran",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Ekran-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Elipbe-Bold.ttf",
+  "name": "UKIJ Elipbe Bold",
+  "family": "UKIJ Elipbe",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Elipbe Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Elipbe-Regular.ttf",
+  "name": "UKIJ Elipbe",
+  "family": "UKIJ Elipbe",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Elipbe-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Elipbe_Chekitlik-Bold.ttf",
+  "name": "UKIJ Elipbe_Chekitlik Bold",
+  "family": "UKIJ Elipbe_Chekitlik",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Elipbe_Chekitlik Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Elipbe_Chekitlik-Regular.ttf",
+  "name": "UKIJ Elipbe_Chekitlik",
+  "family": "UKIJ Elipbe_Chekitlik",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Elipbe_Chekitlik-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Esliye-Bold.ttf",
+  "name": "UKIJ Esliye Bold",
+  "family": "UKIJ Esliye",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Esliye Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Esliye-Regular.ttf",
+  "name": "UKIJ Esliye",
+  "family": "UKIJ Esliye",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Esliye-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Esliye-Chiwer-Regular.ttf",
+  "name": "UKIJ Esliye Chiwer",
+  "family": "UKIJ Esliye Chiwer",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Esliye Chiwer-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Esliye-Neqish-Regular.ttf",
+  "name": "UKIJ Esliye Neqish",
+  "family": "UKIJ Esliye Neqish",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Esliye Neqish-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Esliye-Qara-Regular.ttf",
+  "name": "UKIJ Esliye Qara",
+  "family": "UKIJ Esliye Qara",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Esliye Qara-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Esliye-Tom-Regular.ttf",
+  "name": "UKIJ Esliye Tom",
+  "family": "UKIJ Esliye Tom",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Esliye Tom-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Inchike-Bold.ttf",
+  "name": "UKIJ Inchike Bold",
+  "family": "UKIJ Inchike",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Inchike Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Inchike-Regular.ttf",
+  "name": "UKIJ Inchike",
+  "family": "UKIJ Inchike",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Inchike-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Jelliy-Regular.ttf",
+  "name": "UKIJ Jelliy",
+  "family": "UKIJ Jelliy",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Jelliy-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Junun-Regular.ttf",
+  "name": "UKIJ Junun",
+  "family": "UKIJ Junun",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Junun-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kawak-Regular.ttf",
+  "name": "UKIJ Kawak",
+  "family": "UKIJ Kawak",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kawak-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kawak-3D-Bold.ttf",
+  "name": "UKIJ Kawak 3D Bold",
+  "family": "UKIJ Kawak 3D",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Kawak 3D Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kawak-3D-Regular.ttf",
+  "name": "UKIJ Kawak 3D",
+  "family": "UKIJ Kawak 3D",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kawak 3D-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kesme-Bold.ttf",
+  "name": "UKIJ Kesme Bold",
+  "family": "UKIJ Kesme",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Kesme Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kesme-Regular.ttf",
+  "name": "UKIJ Kesme",
+  "family": "UKIJ Kesme",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kesme-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kesme-Tuz-Bold.ttf",
+  "name": "UKIJ Kesme Tuz Bold",
+  "family": "UKIJ Kesme Tuz",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Kesme Tuz Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kesme-Tuz-Regular.ttf",
+  "name": "UKIJ Kesme Tuz",
+  "family": "UKIJ Kesme Tuz",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kesme Tuz-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Regular.ttf",
+  "name": "UKIJ Kufi",
+  "family": "UKIJ Kufi",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-3D-Regular.ttf",
+  "name": "UKIJ Kufi 3D",
+  "family": "UKIJ Kufi 3D",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi 3D-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Chiwer-Regular.ttf",
+  "name": "UKIJ Kufi Chiwer",
+  "family": "UKIJ Kufi Chiwer",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi Chiwer-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Gul-Regular.ttf",
+  "name": "UKIJ Kufi Gul",
+  "family": "UKIJ Kufi Gul",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi Gul-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Kawak-Regular.ttf",
+  "name": "UKIJ Kufi Kawak",
+  "family": "UKIJ Kufi Kawak",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi Kawak-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Tar-Regular.ttf",
+  "name": "UKIJ Kufi Tar",
+  "family": "UKIJ Kufi Tar",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi Tar-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Uz-Regular.ttf",
+  "name": "UKIJ Kufi Uz",
+  "family": "UKIJ Kufi Uz",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi Uz-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Yay-Bold.ttf",
+  "name": "UKIJ Kufi Yay Bold",
+  "family": "UKIJ Kufi Yay",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi Yay Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Yay-Regular.ttf",
+  "name": "UKIJ Kufi Yay",
+  "family": "UKIJ Kufi Yay",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi Yay-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Kufi-Yolluq-Regular.ttf",
+  "name": "UKIJ Kufi Yolluq",
+  "family": "UKIJ Kufi Yolluq",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Kufi Yolluq-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Mejnun-Regular.ttf",
+  "name": "UKIJ Mejnun",
+  "family": "UKIJ Mejnun",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Mejnun-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Mejnuntal-Regular.ttf",
+  "name": "UKIJ Mejnuntal",
+  "family": "UKIJ Mejnuntal",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Mejnuntal-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Merdane-Regular.ttf",
+  "name": "UKIJ Merdane",
+  "family": "UKIJ Merdane",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Merdane-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Moy-Qelem-Regular.ttf",
+  "name": "UKIJ Moy Qelem",
+  "family": "UKIJ Moy Qelem",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Moy Qelem-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Nasq-Bold.ttf",
+  "name": "UKIJ Nasq Bold",
+  "family": "UKIJ Nasq",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Nasq Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Nasq-Regular.ttf",
+  "name": "UKIJ Nasq",
+  "family": "UKIJ Nasq",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Nasq-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Nasq-Zilwa-Bold.ttf",
+  "name": "UKIJ Nasq Zilwa Bold",
+  "family": "UKIJ Nasq Zilwa",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Nasq Zilwa Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Nasq-Zilwa-Regular.ttf",
+  "name": "UKIJ Nasq Zilwa",
+  "family": "UKIJ Nasq Zilwa",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Nasq Zilwa-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Orqun-Basma-Regular.ttf",
+  "name": "UKIJ Orqun Basma",
+  "family": "UKIJ Orqun Basma",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Orqun Basma-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Orqun-Yazma-Regular.ttf",
+  "name": "UKIJ Orqun Yazma",
+  "family": "UKIJ Orqun Yazma",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Orqun Yazma-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Orxun-Yensey-Regular.ttf",
+  "name": "UKIJ Orxun-Yensey",
+  "family": "UKIJ Orxun-Yensey",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Orxun-Yensey-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Qara-Bold.ttf",
+  "name": "UKIJ Qara Bold",
+  "family": "UKIJ Qara",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Qara Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Qara-Regular.ttf",
+  "name": "UKIJ Qara",
+  "family": "UKIJ Qara",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Qara-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Qolyazma-Regular.ttf",
+  "name": "UKIJ Qolyazma",
+  "family": "UKIJ Qolyazma",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Qolyazma-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Qolyazma-Tez-Regular.ttf",
+  "name": "UKIJ Qolyazma Tez",
+  "family": "UKIJ Qolyazma Tez",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Qolyazma Tez-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Qolyazma-Tuz-Regular.ttf",
+  "name": "UKIJ Qolyazma Tuz",
+  "family": "UKIJ Qolyazma Tuz",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Qolyazma Tuz-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Qolyazma-Yantu-Regular.ttf",
+  "name": "UKIJ Qolyazma Yantu",
+  "family": "UKIJ Qolyazma Yantu",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Qolyazma Yantu-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Ruqi-Regular.ttf",
+  "name": "UKIJ Ruqi",
+  "family": "UKIJ Ruqi",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Ruqi-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Saet-Regular.ttf",
+  "name": "UKIJ Saet",
+  "family": "UKIJ Saet",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Saet-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Sulus-Bold.ttf",
+  "name": "UKIJ Sulus Bold",
+  "family": "UKIJ Sulus",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Sulus Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Sulus-Regular.ttf",
+  "name": "UKIJ Sulus",
+  "family": "UKIJ Sulus",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Sulus-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Sulus-Tom-Regular.ttf",
+  "name": "UKIJ Sulus Tom",
+  "family": "UKIJ Sulus Tom",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Sulus Tom-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Teng-Bold.ttf",
+  "name": "UKIJ Teng Bold",
+  "family": "UKIJ Teng",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Teng Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Teng-Regular.ttf",
+  "name": "UKIJ Teng",
+  "family": "UKIJ Teng",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Teng-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tiken-Regular.ttf",
+  "name": "UKIJ Tiken",
+  "family": "UKIJ Tiken",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tiken-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Title-Regular.ttf",
+  "name": "UKIJ Title",
+  "family": "UKIJ Title",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Title-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tor-Regular.ttf",
+  "name": "UKIJ Tor",
+  "family": "UKIJ Tor",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tor-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tughra-Regular.ttf",
+  "name": "UKIJ Tughra",
+  "family": "UKIJ Tughra",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tughra-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Bold.ttf",
+  "name": "UKIJ Tuz Bold",
+  "family": "UKIJ Tuz",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Regular.ttf",
+  "name": "UKIJ Tuz",
+  "family": "UKIJ Tuz",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Basma-Bold.ttf",
+  "name": "UKIJ Tuz Basma Bold",
+  "family": "UKIJ Tuz Basma",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Basma Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Basma-Regular.ttf",
+  "name": "UKIJ Tuz Basma",
+  "family": "UKIJ Tuz Basma",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Basma-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Gezit-Bold.ttf",
+  "name": "UKIJ Tuz Gezit Bold",
+  "family": "UKIJ Tuz Gezit",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Gezit Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Gezit-Regular.ttf",
+  "name": "UKIJ Tuz Gezit",
+  "family": "UKIJ Tuz Gezit",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Gezit-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Kitab-Bold.ttf",
+  "name": "UKIJ Tuz Kitab Bold",
+  "family": "UKIJ Tuz Kitab",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Kitab Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Kitab-Regular.ttf",
+  "name": "UKIJ Tuz Kitab",
+  "family": "UKIJ Tuz Kitab",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Kitab-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Neqish-Regular.ttf",
+  "name": "UKIJ Tuz Neqish",
+  "family": "UKIJ Tuz Neqish",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Neqish-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Qara-Bold.ttf",
+  "name": "UKIJ Tuz Qara Bold",
+  "family": "UKIJ Tuz Qara",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Qara Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Qara-Regular.ttf",
+  "name": "UKIJ Tuz Qara",
+  "family": "UKIJ Tuz Qara",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Qara-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Tom-Regular.ttf",
+  "name": "UKIJ Tuz Tom",
+  "family": "UKIJ Tuz Tom",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Tom-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Tor-Bold.ttf",
+  "name": "UKIJ Tuz Tor Bold",
+  "family": "UKIJ Tuz Tor",
+  "style": "Bold",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Tor Bold-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Tuz-Tor-Regular.ttf",
+  "name": "UKIJ Tuz Tor",
+  "family": "UKIJ Tuz Tor",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Tuz Tor-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Yanfon-Regular.ttf",
+  "name": "UKIJ Yanfon",
+  "family": "UKIJ Yanfon",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Yanfon-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ },
+ {
+  "file": "UKIJ-Zilwa-Regular.ttf",
+  "name": "UKIJ Zilwa",
+  "family": "UKIJ Zilwa",
+  "style": "Regular",
+  "license": "LGPL",
+  "poster": "UKIJ Zilwa-poster.jpg",
+  "source": "UKIJ (Uyghur Kompyuter Ilimi Jemʼiyiti)"
+ }
+]
